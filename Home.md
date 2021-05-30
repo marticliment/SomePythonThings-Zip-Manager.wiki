@@ -1,6 +1,9 @@
 <h1>SomePythonThings Zip Manager</h1>
 SomePythonThings Zip manager is an application that lets you compress and extract files in a clever way. Not as other compression applications, SomePythonThings Zip Manager has been developed to be useful. SomePythonThings Zip Manager is an open-source application, and it's also 100% free.<br>
 <br>In this wiki you'll find all the information needed to use it like a boss.
+<h2>Contents</h2>
+<a href="">How-to: The compression tab</a><br>
+<a href="">How-to: The extraction tab (coming)</a><br>
 <h2>General Features:</h2>
  - Fast compression and extraction<br>
  - Drag-and-drop support to compress and extract files<br>
