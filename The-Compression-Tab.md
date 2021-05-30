@@ -11,6 +11,6 @@ Here is where you can compress some files into a single to:<br>
      - Use the add files/folder buttons from the toolbar<br>
 <li>On the toolbar, select the compression algorithm which should be used to compress the files: Deflate (Default), BZip2, LZMA or None
 <li>On the toolbar, select the compression rate from 1 to 9. 1 is faster and less compressed, 9 is slower but more compressed.
-<li>Start the compression by clicking the "Compress" button at the bottom-left corner. You can cancel the process by licking again there.
+<li>Start the compression by clicking the "Compress" button at the bottom-left corner. You can cancel the process by clicking again there.
 <li>Once the compression has started, you will be able to check the individual status of each file and folder by looking at the "Status" column: Pending, Compressing, Done, Canceled or Failed. 
 <img src="https://raw.githubusercontent.com/martinet101/SomePythonThings-Zip-Manager/master/media/banner_compress.png" style="border-radius:5px;" width=800><br><br>
