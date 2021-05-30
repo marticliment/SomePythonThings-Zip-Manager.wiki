@@ -3,7 +3,6 @@ Here is where you can compress some files into a single to:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) Share them easily<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) Save up disk space<br>
 <br>
-<img src="https://raw.githubusercontent.com/martinet101/SomePythonThings-Zip-Manager/master/media/banner_compress.png" style="border-radius:5px;" width=800><br><br>
 <h2>The guide:</h2>
 <ol><li>Add some files or folders. There are 4 ways of doing it:<br>
      - Drag and drop from the file explorer <br>
@@ -14,3 +13,4 @@ Here is where you can compress some files into a single to:<br>
 <li>On the toolbar, select the compression rate from 1 to 9. 1 is faster and less compressed, 9 is slower but more compressed.
 <li>Start the compression by clicking the "Compress" button at the bottom-left corner. You can cancel the process by licking again there.
 <li>Once the compression has started, you will be able to check the individual status of each file and folder by looking at the "Status" column: Pending, Compressing, Done, Canceled or Failed. 
+<img src="https://raw.githubusercontent.com/martinet101/SomePythonThings-Zip-Manager/master/media/banner_compress.png" style="border-radius:5px;" width=800><br><br>
