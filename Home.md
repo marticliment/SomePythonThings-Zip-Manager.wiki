@@ -4,7 +4,7 @@ SomePythonThings Zip manager is an application that lets you compress and extrac
 <h2>Contents</h2>
 <a href="Installation">How-to: Installation</a><br>
 <a href="The-Compression-Tab">How-to: The compression tab</a><br>
-<a href="The-Extraction-Tab">How-to: The extraction tab (coming)</a><br>
+<a href="The-Extraction-Tab">How-to: The extraction tab</a><br>
 <h2>General Features:</h2>
  - Fast compression and extraction<br>
  - Drag-and-drop support to compress and extract files<br>
