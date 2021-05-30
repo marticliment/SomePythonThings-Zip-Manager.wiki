@@ -1,10 +1,10 @@
-<h1>Compression Tab</h1>
+<h1>The Compression Tab: How-to</h1>
 Here is where you can compress some files into a single to:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) Share them easily<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) Save up disk space<br>
-
+<br>
 <img src="https://raw.githubusercontent.com/martinet101/SomePythonThings-Zip-Manager/master/media/banner_compress.png" style="border-radius:5px;" width=800><br><br>
-<h2>Steps</h2>
+<h2>The guide:</h2>
 <ol><li>Add some files or folders. There are 4 ways of doing it:<br>
      - Drag and drop from the file explorer <br>
      - Drag and drop from the left pane<br>
