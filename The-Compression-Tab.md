@@ -3,6 +3,7 @@ Here is where you can compress some files into a single to:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) Share them easily<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) Save up disk space<br>
 
+<img src="https://raw.githubusercontent.com/martinet101/SomePythonThings-Zip-Manager/master/media/banner_compress.png" style="border-radius:5px;" width=800><br><br>
 <h2>Steps</h2>
 <ol><li>Add some files or folders. There are 4 ways of doing it:<br>
      - Drag and drop from the file explorer <br>
